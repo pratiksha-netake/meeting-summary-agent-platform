@@ -36,7 +36,7 @@ jobs:
 
       - name: Compile, run unit tests & package JAR
         working-directory: ${{ matrix.service }}
-        run: ./mvnw -B verify -Dtest="*Test" -DfailIfNoTests=false
+        run: ./mvnw -B verify -Dtest="*Test" -Dsurefire.failIfNoSpecifiedTests=false
 
   build-frontend:
     name: Lint & Build Frontend (React + Vite)
