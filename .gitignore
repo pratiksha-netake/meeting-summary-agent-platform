@@ -1,0 +1,71 @@
+# Secrets & Local Configs
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.jks
+application-local.properties
+application-local.yml
+application-secret.properties
+application-secret.yml
+
+# Java / Maven
+target/
+*.jar
+*.war
+*.ear
+*.log
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+
+# IDEs
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+.vscode/
+
+# OS & Temp
+.DS_Store
+Thumbs.db
+test-summary.pdf# Secrets & Local Configs
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.jks
+application-local.properties
+application-local.yml
+application-secret.properties
+application-secret.yml
+
+# Java / Maven
+target/
+*.jar
+*.war
+*.ear
+*.log
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+
+# IDEs
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+.vscode/
+
+# OS & Temp
+.DS_Store
+Thumbs.db
+test-summary.pdf
